@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>สมัครสมาชิก | LibrarySpace</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="auth-page">
+  <aside class="auth-art">
+    <a class="brand" href="index.html"><span class="brand-mark">▥</span>LibrarySpace</a>
+    <div><h1>พื้นที่สำหรับไอเดียและการเรียนรู้</h1><p>สร้างบัญชีเพื่อเริ่มจองพื้นที่ที่เหมาะกับคุณ</p></div>
+    <small>ห้องสมุดสำหรับการเรียนรู้ยุคใหม่</small>
+  </aside>
+  <main class="auth-form">
+    <div class="auth-box">
+      <h1>สร้างบัญชีใหม่</h1><p>ใช้เวลาเพียงครู่เดียวเพื่อเริ่มต้นใช้งาน</p>
+      <form id="registerForm">
+        <div class="field"><label>ชื่อที่แสดง</label><input required placeholder="ชื่อ - นามสกุล"></div>
+        <div class="field"><label>อีเมล</label><input type="email" required placeholder="name@example.com"></div>
+        <div class="field"><label>รหัสผ่าน</label><input type="password" minlength="6" required placeholder="อย่างน้อย 6 ตัวอักษร"></div>
+        <button class="btn btn-primary" type="submit">สมัครสมาชิก</button>
+      </form>
+      <p class="auth-foot">มีบัญชีอยู่แล้ว? <a class="link" href="login.html">เข้าสู่ระบบ</a><br><br><a href="index.html">← กลับหน้าแรก</a></p>
+    </div>
+  </main>
+  <div class="toast"></div>
+  <script src="js/main.js"></script>
+  <script src="js/login.js"></script>
+</body>
+</html>

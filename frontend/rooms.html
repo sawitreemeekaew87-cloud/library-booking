@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ห้องทั้งหมด | LibrarySpace</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header"><nav class="nav"><a class="brand" href="index.html"><span class="brand-mark">▥</span>LibrarySpace</a><div class="nav-links"><a href="index.html">หน้าแรก</a><a class="active" href="rooms.html">ห้องทั้งหมด</a><a href="my-bookings.html">การจองของฉัน</a><a href="login.html">เข้าสู่ระบบ</a></div></nav></header>
+  <main class="page-wrap">
+    <div class="crumb">หน้าแรก / ห้องทั้งหมด</div>
+    <h1 class="page-title">ค้นหาห้องที่ใช่สำหรับคุณ</h1>
+    <p class="page-sub">เลือกประเภทห้องและจำนวนผู้ใช้งานที่ต้องการ</p>
+    <div class="filters">
+      <div class="field"><label>ประเภทห้อง</label><select id="typeFilter"><option value="">ทุกประเภท</option><option>ห้องอ่านหนังสือ</option><option>ห้องประชุมกลุ่ม</option><option>ห้องทำงานร่วมกัน</option><option>ห้องคอมพิวเตอร์</option></select></div>
+      <div class="field"><label>จำนวนผู้ใช้งาน</label><select id="capFilter"><option value="0">ทุกจำนวน</option><option value="4">1–4 คน</option><option value="8">5–8 คน</option><option value="100">9 คนขึ้นไป</option></select></div>
+      <div class="field"><label>วันที่ต้องการใช้</label><input type="date" id="dateFilter"></div>
+    </div>
+    <div class="rooms-list" id="roomList"></div>
+  </main>
+  <footer class="footer"><strong>LibrarySpace</strong> · ระบบจองห้องสมุด &copy; 2026</footer>
+  <script src="js/main.js"></script>
+  <script src="js/rooms.js"></script>
+</body>
+</html>
